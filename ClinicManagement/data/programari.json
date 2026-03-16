@@ -1,0 +1,11 @@
+[ {
+  "id" : 165,
+  "pacient" : {
+    "id" : 131,
+    "nume" : "Fineu",
+    "prenume" : "Ioana",
+    "varsta" : 24
+  },
+  "data" : 1766908800000,
+  "scopul_programarii" : "Aparat dentar"
+} ]

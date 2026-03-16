@@ -1,0 +1,14 @@
+<ArrayList>
+  <item>
+    <id>170</id>
+    <nume>Amariei</nume>
+    <prenume>Ana</prenume>
+    <varsta>23</varsta>
+  </item>
+  <item>
+    <id>172</id>
+    <nume>Ionescu</nume>
+    <prenume>Mihai</prenume>
+    <varsta>24</varsta>
+  </item>
+</ArrayList>

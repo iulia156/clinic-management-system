@@ -1,0 +1,16 @@
+[ {
+  "id" : 177,
+  "nume" : "Amariei",
+  "prenume" : "Ioana",
+  "varsta" : 29
+}, {
+  "id" : 167,
+  "nume" : "Aioanei",
+  "prenume" : "Maria",
+  "varsta" : 20
+}, {
+  "id" : 168,
+  "nume" : "Aioanei",
+  "prenume" : "Maria",
+  "varsta" : 28
+} ]

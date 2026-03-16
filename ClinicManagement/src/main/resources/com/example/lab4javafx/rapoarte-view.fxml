@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<TabPane xmlns:fx="http://javafx.com/fxml"
+         fx:controller="com.example.lab4javafx.RapoarteController">
+
+    <Tab text="Programări pe Pacient" closable="false">
+        <VBox spacing="10.0">
+            <padding>
+                <Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/>
+            </padding>
+            <Label text="Număr de Programări pentru fiecare Pacient" style="-fx-font-weight: bold;"/>
+            <TableView fx:id="raportPacientTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colPacientNume" text="Nume" prefWidth="150"/>
+                    <TableColumn fx:id="colPacientPrenume" text="Prenume" prefWidth="150"/>
+                    <TableColumn fx:id="colNrProgramari" text="Nr. Programări" prefWidth="100"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </Tab>
+
+    <Tab text="Programări pe Lună" closable="false">
+        <VBox spacing="10.0">
+            <padding>
+                <Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/>
+            </padding>
+            <Label text="Programări pe Lună (cele mai aglomerate)" style="-fx-font-weight: bold;"/>
+            <TableView fx:id="raportLunaTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colLuna" text="Luna" prefWidth="150"/>
+                    <TableColumn fx:id="colNrProgramariLuna" text="Nr. Programări" prefWidth="150"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </Tab>
+
+    <Tab text="Zile de la Ultima Programare" closable="false">
+        <VBox spacing="10.0">
+            <padding>
+                <Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/>
+            </padding>
+            <Label text="Zile trecute de la ultima programare a Pacientului" style="-fx-font-weight: bold;"/>
+            <TableView fx:id="raportZileTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colZileNume" text="Pacient" prefWidth="150"/>
+                    <TableColumn fx:id="colZileUltimaData" text="Ultima Dată" prefWidth="150"/>
+                    <TableColumn fx:id="colZileTrecute" text="Zile Trecute" prefWidth="100"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </Tab>
+
+</TabPane>

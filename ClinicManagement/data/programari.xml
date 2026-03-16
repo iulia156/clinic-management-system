@@ -1,0 +1,13 @@
+<ArrayList>
+  <item>
+    <id>171</id>
+    <pacient>
+      <id>170</id>
+      <nume>Amariei</nume>
+      <prenume>Ana</prenume>
+      <varsta>23</varsta>
+    </pacient>
+    <data>1765285200000</data>
+    <scopul_programarii>Detartraj</scopul_programarii>
+  </item>
+</ArrayList>

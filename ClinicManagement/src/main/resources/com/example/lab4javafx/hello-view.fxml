@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.layout.BorderPane?>
+
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.lab4javafx.HelloController">
+
+    <top>
+        <Label text="Aplicație de Gestiune Clinica"
+               style="-fx-font-size: 20px; -fx-font-weight: bold;"
+               alignment="CENTER">
+            <padding>
+                <Insets top="10.0" right="20.0" bottom="10.0" left="20.0"/>
+            </padding>
+        </Label>
+    </top>
+
+    <center>
+        <SplitPane dividerPositions="0.5">
+            <fx:include fx:id="pacientView" source="pacient-view.fxml"/>
+            <fx:include fx:id="programareView" source="programare-view.fxml"/>
+        </SplitPane>
+    </center>
+
+</BorderPane>
